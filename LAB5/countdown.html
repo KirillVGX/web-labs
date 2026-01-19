@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Практика 5 — Countdown</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <div class="header">
+          <div class="h1">Зворотній лічильник</div>
+          <div><a href="index.html" class="btn ghost">Назад</a></div>
+        </div>
+
+        <p class="small">
+          Подію можна змінити у файлі <code>js/countdown.js</code>. Показуються
+          дні, години, хвилини, секунди.
+        </p>
+
+        <div class="countdown-grid" id="countdown">
+          <div class="countdown-item">
+            <div class="num" id="days">0</div>
+            <div class="label">Днів</div>
+          </div>
+          <div class="countdown-item">
+            <div class="num" id="hours">0</div>
+            <div class="label">Годин</div>
+          </div>
+          <div class="countdown-item">
+            <div class="num" id="minutes">0</div>
+            <div class="label">Хвилин</div>
+          </div>
+          <div class="countdown-item">
+            <div class="num" id="seconds">0</div>
+            <div class="label">Секунд</div>
+          </div>
+        </div>
+
+        <div style="margin-top: 16px">
+          <button class="btn" id="subscribe">Підписатися</button>
+          <div id="sub-msg" class="small" style="margin-top: 12px"></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/countdown.js"></script>
+  </body>
+</html>

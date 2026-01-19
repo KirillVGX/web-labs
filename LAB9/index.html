@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Практична №9</title>
+  </head>
+  <body>
+    <h2>Ім'я користувача</h2>
+    <input type="text" id="usernameInput" placeholder="Введіть ім'я" />
+    <button onclick="saveName()">Зберегти</button>
+    <p id="usernameOutput"></p>
+
+    <hr />
+
+    <h2>Кількість переглядів сторінки</h2>
+    <p id="viewsBox"></p>
+
+    <hr />
+
+    <h2>ToDo список</h2>
+    <input type="text" id="todoInput" placeholder="Нове завдання" />
+    <button onclick="addTodo()">Додати</button>
+    <ul id="todoList"></ul>
+
+    <hr />
+
+    <h2>Кошик покупок (індивідуальне №12)</h2>
+    <button onclick="addToCart('Товар 1')">Додати Товар 1</button>
+    <button onclick="addToCart('Товар 2')">Додати Товар 2</button>
+    <ul id="cartList"></ul>
+
+    <hr />
+
+    <button onclick="clearAll()">Очистити все</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>

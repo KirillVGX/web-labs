@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Практика 5 — Contact Us</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="header">
+        <div class="h1">Contact Us — Валідація</div>
+        <div><a href="index.html" class="btn ghost">Назад</a></div>
+      </div>
+
+      <form id="contact-form" novalidate>
+        <div class="form-row">
+          <label for="name">Your Name</label>
+          <input id="name" name="name" type="text" placeholder="Ім'я та прізвище" />
+          <div class="error-text" data-for="name" style="display:none"></div>
+        </div>
+
+        <div class="form-row">
+          <label for="age">Age</label>
+          <input id="age" name="age" type="number" placeholder="Вік" />
+          <div class="error-text" data-for="age" style="display:none"></div>
+        </div>
+
+        <div class="form-row">
+          <label for="email">E-Mail</label>
+          <input id="email" name="email" type="email" placeholder="example@mail.com" />
+          <div class="error-text" data-for="email" style="display:none"></div>
+        </div>
+
+        <div class="form-row">
+          <label for="website">Your Website (опціонально)</label>
+          <input id="website" name="website" type="text" placeholder="https://..." />
+          <div class="error-text" data-for="website" style="display:none"></div>
+        </div>
+
+        <div class="form-row">
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message" placeholder="Повідомлення..."></textarea>
+          <div class="error-text" data-for="message" style="display:none"></div>
+        </div>
+
+        <div style="display:flex;gap:8px;align-items:center">
+          <button class="btn" type="submit">Send Message</button>
+          <button class="btn ghost" type="reset">Reset</button>
+        </div>
+      </form>
+
+      <p class="note">Валідація: ім'я 2-30 символів (латиниця/кирилиця, пробіл, дефіс), вік 18-130, email валідний, website пусто або валідний URL, message 10-350 символів.</p>
+
+    </div>
+  </div>
+
+  <script src="js/validation.js"></script>
+</body>
+</html>

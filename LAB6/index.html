@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Практична робота №6 — Promise, async/await</title>
+    <link rel="stylesheet" href="./style.css">
+  </head>
+  <body>
+    <h1>Практична робота №6 — Promise, async/await</h1>
+    <div class="container">
+      <div class="btn-grid">
+        <button onclick="task1()">Task 1</button>
+        <button onclick="task2_then()">Task 2 (then)</button>
+        <button onclick="task2_await()">Task 2 (await)</button>
+        <button onclick="task3()">Task 3</button>
+        <button onclick="task5()">Task 5 послідовно</button>
+        <button onclick="task6()">Task 6 паралельно</button>
+      </div>
+
+      <textarea id="log" readonly></textarea>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

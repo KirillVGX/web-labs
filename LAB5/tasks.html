@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Практика 5 — Tasks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="header">
+        <div class="h1">Керування задачами</div>
+        <div><a href="index.html" class="btn ghost">Назад</a></div>
+      </div>
+
+      <div class="tasks-controls">
+        <input id="task-input" placeholder="Нова задача..." type="text" style="flex:1; padding:8px 12px; border-radius:8px; border:1px solid rgba(255,255,255,0.04)">
+        <button class="btn" id="create-task">Створити</button>
+      </div>
+
+      <ul id="task-list" class="task-list card" style="padding:12px;"></ul>
+
+      <p class="note">Натискання на кнопку «видалити» не видаляє — задача переміщається в кінець списку і помічається як виконана (текст перекреслений), кнопка видалення зникає.</p>
+
+    </div>
+  </div>
+
+  <script src="js/tasks.js"></script>
+</body>
+</html>
